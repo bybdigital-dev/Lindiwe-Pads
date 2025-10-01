@@ -43,10 +43,6 @@ export default function Products() {
     },
   ];
 
-  const handleOrderClick = (productTitle: string) => {
-    console.log(`Order clicked for: ${productTitle}`);
-  };
-
   return (
     <div className="min-h-screen">
       <Navigation />
@@ -71,7 +67,6 @@ export default function Products() {
                   image={product.image}
                   title={product.title}
                   description={product.description}
-                  onOrderClick={() => handleOrderClick(product.title)}
                 />
               ))}
             </div>

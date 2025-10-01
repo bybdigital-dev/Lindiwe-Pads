@@ -5,7 +5,7 @@ interface ProductCardProps {
   image: string;
   title: string;
   description: string;
-  onOrderClick: () => void;
+  onOrderClick?: () => void;
 }
 
 export default function ProductCard({ image, title, description, onOrderClick }: ProductCardProps) {
@@ -22,14 +22,16 @@ export default function ProductCard({ image, title, description, onOrderClick }:
         <h3 className="text-xl font-semibold mb-2 text-foreground" data-testid="text-product-title">
           {title}
         </h3>
-        <p className="text-muted-foreground mb-4 leading-relaxed">{description}</p>
-        <Button
-          onClick={onOrderClick}
-          className="w-full rounded-full"
-          data-testid="button-order-now"
-        >
-          Order Now
-        </Button>
+        <p className="text-muted-foreground leading-relaxed">{description}</p>
+        {onOrderClick && (
+          <Button
+            onClick={onOrderClick}
+            className="w-full rounded-full mt-4"
+            data-testid="button-order-now"
+          >
+            Order Now
+          </Button>
+        )}
       </div>
     </Card>
   );
