@@ -1,0 +1,33 @@
+Add a new page called “Meet the Team” in the main navigation.
+
+Meet the Team Page Content:
+
+Heading: Meet the Team
+
+Subheading: Vukulu Byo Ndzi Be!
+
+Team Profile Section:
+
+Name: Lindiwe Nkuna Kgopa
+
+Title: Pioneering Industrialist and Catalyst for Change
+
+Profile Image (placeholder if not provided).
+
+Bio:
+
+Lindiwe Nkuna Kgopa is South Africa’s trailblazing industrialist, renowned for her unparalleled contributions to the manufacturing sector and her relentless drive for social change. As the founder and visionary behind Lindiwe Pads, Lindiwe has shattered glass ceilings by establishing Africa’s first large-scale sanitary pad manufacturing plant, a ground-breaking facility run entirely by women. This state-of-the-art plant, capable of producing 800 pads per minute across various ranges, highlights her dedication to innovation and empowerment.
+
+In recognition of her extraordinary achievements, Lindiwe has garnered prestigious accolades, including the 2022 Inaugural BIS Conference Award and the coveted Entrepreneur of the Year award in the Business Partners Emerging Category (2023). Her remarkable success has cemented her status as a beacon of inspiration for aspiring entrepreneurs.
+
+Lindiwe Pads is not just a brand; it is a movement redefining the menstrual economy. As the only black female entrepreneur at the forefront of this vital industry, Lindiwe stands as a powerful symbol of empowerment. Her unwavering dedication to producing SABS-compliant, proudly South African sanitary pads has positioned Lindiwe Pads as a formidable force in a sector historically dominated by men.
+
+Lindiwe Nkuna Kgopa’s journey is a testament to the transformative power of vision, resilience, and leadership. Through her work, she is driving profound change, making an indelible impact on the lives of women across the continent, and championing a new era of female-led industrial innovation.
+
+Style:
+
+Clean layout with her profile picture on the left, bio text on the right (on desktop) and stacked on mobile.
+
+Highlight key achievements with icons/badges (awards, innovation, empowerment).
+
+Use brand pink for accents and gold highlights for awards.

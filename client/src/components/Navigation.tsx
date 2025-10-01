@@ -20,6 +20,7 @@ export default function Navigation() {
     { label: "Home", href: "/" },
     { label: "About Us", href: "/about" },
     { label: "Our Brand Story", href: "/brand-story" },
+    { label: "Meet the Team", href: "/team" },
     { label: "Products", href: "/products" },
     { label: "Gallery", href: "/gallery" },
     { label: "Become a Reseller", href: "/reseller" },
