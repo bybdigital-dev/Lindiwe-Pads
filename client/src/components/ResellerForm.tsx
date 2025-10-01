@@ -1,10 +1,14 @@
 import { useState } from "react";
+import { useMutation } from "@tanstack/react-query";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
+import { useToast } from "@/hooks/use-toast";
+import { apiRequest } from "@/lib/queryClient";
 
 export default function ResellerForm() {
+  const { toast } = useToast();
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -13,9 +17,30 @@ export default function ResellerForm() {
     message: "",
   });
 
+  const mutation = useMutation({
+    mutationFn: async (data: typeof formData) => {
+      const res = await apiRequest("POST", "/api/reseller", data);
+      return await res.json();
+    },
+    onSuccess: () => {
+      toast({
+        title: "Application submitted!",
+        description: "Thank you for your interest. We'll review your application and get back to you within 48 hours.",
+      });
+      setFormData({ name: "", email: "", phone: "", location: "", message: "" });
+    },
+    onError: (error: Error) => {
+      toast({
+        title: "Error",
+        description: error.message || "Failed to submit application. Please try again.",
+        variant: "destructive",
+      });
+    },
+  });
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    console.log("Reseller application submitted:", formData);
+    mutation.mutate(formData);
   };
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
@@ -102,8 +127,14 @@ export default function ResellerForm() {
           className="rounded-lg resize-none"
         />
       </div>
-      <Button type="submit" size="lg" className="w-full rounded-full" data-testid="button-submit">
-        Submit Application
+      <Button 
+        type="submit" 
+        size="lg" 
+        className="w-full rounded-full" 
+        data-testid="button-submit"
+        disabled={mutation.isPending}
+      >
+        {mutation.isPending ? "Submitting..." : "Submit Application"}
       </Button>
     </form>
   );
