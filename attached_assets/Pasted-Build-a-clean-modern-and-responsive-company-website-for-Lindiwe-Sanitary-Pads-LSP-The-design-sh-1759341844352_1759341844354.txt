@@ -1,0 +1,98 @@
+Build a clean, modern, and responsive company website for Lindiwe Sanitary Pads (LSP). The design should reflect the brand’s pink identity but balance it with white, light gray, and soft neutral backgrounds to ensure the site looks professional, empowering, and elegant. Use pink for accents (buttons, icons, highlights) with touches of gold/earth tones for contrast.
+
+Website Requirements
+
+Navigation Menu (sticky, top):
+
+Home
+
+About Us
+
+Our Brand Story
+
+Products
+
+Gallery
+
+Become a Reseller
+
+Contact
+
+Footer:
+
+Social media icons with links (Facebook, Instagram, LinkedIn, Twitter/X)
+
+Click-to-chat WhatsApp link (+27793834112)
+
+Company address & contact info
+
+Pages
+
+Home Page:
+
+Hero banner with bold tagline:
+“Taking Back the Menstrual Economy. Revolutionising Sanitary Health Globally.”
+
+CTA buttons: Explore Our Products and Become a Reseller
+
+Feature sections with clean icon cards (About Us, Products, Empowerment Mission).
+
+About Us:
+
+Use provided text.
+
+Highlight stats: “90+ women employed”, “Female empowerment & financial independence”.
+
+Include a supportive image banner.
+
+Our Brand Story:
+
+Use full brand story text provided.
+
+Break into sections: Village, Township, City, Empowerment Journey.
+
+Add visuals that reflect women’s empowerment and community.
+
+Products:
+
+Showcase product cards with images, short descriptions, and CTA Order Now.
+
+Use pink accents on hover states.
+
+Gallery:
+
+Responsive grid gallery.
+
+Soft white background with pink hover overlays.
+
+Become a Reseller:
+
+Short intro: “Join our movement. Empower women in your community.”
+
+Form: Name, Email, Phone, Location, Message
+
+CTA button: Submit Application
+
+Contact Page:
+
+Contact info (address, hours, email, phone).
+
+Google Maps embed of address.
+
+Form submission with fields (Name, Email, Phone, Message).
+
+WhatsApp “Chat with Us” button.
+
+Style Guide
+
+Primary color: Pink (#E91E63 or similar brand pink)
+
+Secondary: White (#FFFFFF) & Light Gray (#F9F9F9)
+
+Accent: Gold/Earth tone (#C7A75D or similar)
+
+Fonts: Poppins or Montserrat for modern, professional look
+
+Layout: Minimal, airy spacing, rounded buttons/cards, smooth hover animations
+
+Responsive: Works seamlessly on desktop, tablet, and mobile
