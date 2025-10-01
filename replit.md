@@ -53,11 +53,10 @@ Preferred communication style: Simple, everyday language.
 - RESTful endpoints under `/api` prefix
 - Form submission endpoints:
   - `POST /api/contact` - Submit contact inquiries
-  - `GET /api/contact` - Retrieve contact inquiries
   - `POST /api/reseller` - Submit reseller applications
-  - `GET /api/reseller` - Retrieve reseller applications
 - Request/response validation using Zod schemas
 - JSON-based API communication
+- No public GET endpoints to protect user privacy and PII
 
 **Data Layer:**
 - **Drizzle ORM** configured for PostgreSQL (NeonDB serverless)
