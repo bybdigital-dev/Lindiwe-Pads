@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Link } from "wouter";
 import { Building2, Heart, Users } from "lucide-react";
-import heroImage from "@assets/generated_images/Empowered_women_community_hero_225a418f.png";
+import heroImage from "@assets/generated_images/image2.jpg";
 
 export default function BuyToDonate() {
   const involvementOptions = [

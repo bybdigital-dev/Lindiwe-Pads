@@ -1,5 +1,6 @@
 import { MapPin, Phone, Mail, Clock } from "lucide-react";
 import { FaFacebook, FaInstagram, FaLinkedin, FaTwitter, FaWhatsapp } from "react-icons/fa";
+import { Link } from "wouter";
 
 export default function Footer() {
   return (
@@ -55,32 +56,62 @@ export default function Footer() {
             <h4 className="text-lg font-semibold mb-4 text-background">Quick Links</h4>
             <ul className="space-y-2">
               <li>
-                <a href="/" className="text-background/80 hover:text-primary transition-colors" data-testid="footer-link-home">
+                <Link
+                  href="/"
+                  className="text-background/80 hover:text-primary transition-colors"
+                  data-testid="footer-link-home"
+                >
                   Home
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/about" className="text-background/80 hover:text-primary transition-colors" data-testid="footer-link-about">
+                <Link
+                  href="/about"
+                  className="text-background/80 hover:text-primary transition-colors"
+                  data-testid="footer-link-about"
+                >
                   About Us
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/brand-story" className="text-background/80 hover:text-primary transition-colors" data-testid="footer-link-brand-story">
+                <Link
+                  href="/brand-story"
+                  className="text-background/80 hover:text-primary transition-colors"
+                  data-testid="footer-link-brand-story"
+                >
                   Our Brand Story
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/products" className="text-background/80 hover:text-primary transition-colors" data-testid="footer-link-products">
+                <Link
+                  href="/products"
+                  className="text-background/80 hover:text-primary transition-colors"
+                  data-testid="footer-link-products"
+                >
                   Products
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/reseller" className="text-background/80 hover:text-primary transition-colors" data-testid="footer-link-reseller">
+                <Link
+                  href="/reseller"
+                  className="text-background/80 hover:text-primary transition-colors"
+                  data-testid="footer-link-reseller"
+                >
                   Become a Reseller
-                </a>
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/buy-to-donate"
+                  className="text-background/80 hover:text-primary transition-colors"
+                  data-testid="footer-link-buy-to-donate"
+                >
+                  Buy to Donate
+                </Link>
               </li>
             </ul>
           </div>
+
 
           <div>
             <h4 className="text-lg font-semibold mb-4 text-background">Contact Info</h4>
