@@ -39,6 +39,7 @@ Preferred communication style: Simple, everyday language.
 - Team: Founder profile with achievements
 - Products: Product catalog with order CTAs
 - Gallery: Image grid with lightbox functionality
+- Buy to Donate: Corporate partnership program for CSI initiatives
 - Reseller: Application form and benefits
 - Contact: Contact form and company information
 
