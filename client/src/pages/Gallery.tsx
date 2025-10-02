@@ -1,27 +1,30 @@
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import GalleryGrid from "@/components/GalleryGrid";
-import heroImage from "@assets/generated_images/Empowered_women_community_hero_225a418f.png";
-import factoryImage from "@assets/generated_images/Women_manufacturing_facility_teamwork_5bbf98cb.png";
-import villageImage from "@assets/generated_images/African_village_community_scene_85f7eb3f.png";
-import townshipImage from "@assets/generated_images/South_African_township_community_9bff2675.png";
-import cityImage from "@assets/generated_images/Modern_South_African_cityscape_ab37d3a9.png";
-import productImage from "@assets/generated_images/Sanitary_pad_product_packaging_7ced385b.png";
+import image1 from "@assets/generated_images/image1.jpg";
+import image2 from "@assets/generated_images/image2.jpg";
+import image3 from "@assets/generated_images/image3.jpeg";
+import image4 from "@assets/generated_images/image4.png";
+import image5 from "@assets/generated_images/image5.png";
+import image7 from "@assets/generated_images/image7.png";
+import image8 from "@assets/generated_images/image8.png";
+import image9 from "@assets/generated_images/Image9.png";
+import image10 from "@assets/generated_images/Empowered_women_community_hero_225a418f.png";
 
 export default function Gallery() {
   const images = [
-    { src: heroImage, alt: "Community empowerment event" },
-    { src: factoryImage, alt: "Our production team at work" },
-    { src: villageImage, alt: "Village outreach program" },
-    { src: townshipImage, alt: "Township community engagement" },
-    { src: cityImage, alt: "Expanding to urban markets" },
-    { src: productImage, alt: "Quality product showcase" },
-    { src: heroImage, alt: "Women leadership training" },
-    { src: factoryImage, alt: "Manufacturing excellence" },
-    { src: villageImage, alt: "Rural community support" },
-    { src: townshipImage, alt: "Local business development" },
-    { src: cityImage, alt: "Growing our impact" },
-    { src: productImage, alt: "Product innovation" },
+    { src: image1, alt: "Community empowerment event" },
+    { src: image2, alt: "Our production team at work" },
+    { src: image3, alt: "Village outreach program" },
+    { src: image4, alt: "Township community engagement" },
+    { src: image5, alt: "Expanding to urban markets" },
+    { src: image7, alt: "Quality product showcase" },
+    { src: image8, alt: "Women leadership training" },
+    { src: image9, alt: "Manufacturing excellence" },
+    { src: image10, alt: "Rural community support" },
+    { src: image1, alt: "Local business development" },
+    { src: image1, alt: "Growing our impact" },
+    { src: image1, alt: "Product innovation" },
   ];
 
   return (

@@ -88,7 +88,12 @@ export default function Footer() {
               <li className="flex items-start space-x-3">
                 <MapPin className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
                 <span className="text-background/80 text-sm">
-                  123 Empowerment Street, Johannesburg, South Africa
+                  Stand 1819 Limeroc,
+                  Industrial Park,
+                  Knoppieslaagte, Centurion,
+                  Gauteng,
+                  South Africa,
+                  0035
                 </span>
               </li>
               <li className="flex items-center space-x-3">

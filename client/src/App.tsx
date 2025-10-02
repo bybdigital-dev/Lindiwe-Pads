@@ -10,6 +10,7 @@ import BrandStory from "@/pages/BrandStory";
 import Team from "@/pages/Team";
 import Products from "@/pages/Products";
 import Gallery from "@/pages/Gallery";
+import BuyToDonate from "@/pages/BuyToDonate";
 import Reseller from "@/pages/Reseller";
 import Contact from "@/pages/Contact";
 import NotFound from "@/pages/not-found";
@@ -23,6 +24,7 @@ function Router() {
       <Route path="/team" component={Team} />
       <Route path="/products" component={Products} />
       <Route path="/gallery" component={Gallery} />
+      <Route path="/buy-to-donate" component={BuyToDonate} />
       <Route path="/reseller" component={Reseller} />
       <Route path="/contact" component={Contact} />
       <Route component={NotFound} />

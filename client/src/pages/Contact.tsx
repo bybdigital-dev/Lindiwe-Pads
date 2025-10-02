@@ -28,7 +28,7 @@ export default function Contact() {
           <div className="max-w-6xl mx-auto px-4 md:px-8">
             <div className="grid md:grid-cols-5 gap-12">
               <div className="md:col-span-3">
-                <h2 className="text-2xl md:text-3xl font-bold mb-6 text-foreground">
+                <h2 className="text-2xl md:text-3xl font-bold mb-10 text-foreground">
                   Send Us a Message
                 </h2>
                 <Card className="p-6 md:p-8 rounded-2xl">
@@ -48,12 +48,13 @@ export default function Contact() {
                     <div>
                       <h3 className="font-semibold text-foreground mb-1">Address</h3>
                       <p className="text-sm text-muted-foreground">
-                        123 Empowerment Street
-                        <br />
-                        Johannesburg, 2000
-                        <br />
-                        South Africa
-                      </p>
+                        Stand 1819 Limeroc,
+                        Industrial Park,
+                        Knoppieslaagte, Centurion,
+                        Gauteng,
+                        South Africa,
+                        0035
+                                            </p>
                     </div>
                   </div>
 

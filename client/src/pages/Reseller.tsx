@@ -4,6 +4,11 @@ import ResellerForm from "@/components/ResellerForm";
 import { Check } from "lucide-react";
 import { Card } from "@/components/ui/card";
 
+// ✅ Import images for the new sections
+import placeOrderImg from "@assets/generated_images/resellerorder.png";
+import collectionImg from "@assets/generated_images/resellercollection.png";
+import exclusiveImg from "@assets/generated_images/resellerexclusivebenefit.png";
+
 export default function Reseller() {
   const benefits = [
     "Competitive wholesale pricing",
@@ -21,18 +26,83 @@ export default function Reseller() {
       <Navigation />
 
       <div className="pt-20">
+        {/* Hero Section */}
         <section className="py-16 md:py-24 bg-primary/5">
           <div className="max-w-4xl mx-auto px-4 md:px-8 text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
               Become a Reseller
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
-              Join our movement. Empower women in your community while building your own successful
-              business.
+              Join the Lindiwe Sanitary Pads reseller program and start your journey towards entrepreneurship today!
             </p>
           </div>
         </section>
 
+        {/* New Section: How to Become a Reseller */}
+        <section className="py-16 md:py-24 bg-background">
+          <div className="max-w-6xl mx-auto px-4 md:px-8 space-y-12">
+
+            {/* Here’s how you can become a reseller: */}
+            <div className="text-center">
+              <h2 className="text-2xl md:text-3xl font-bold mb-4 text-foreground">
+                Here’s how you can become a reseller:
+              </h2>
+               </div>
+
+            {/* Place Your Order */}
+            <div className="text-center">
+              <h2 className="text-2xl md:text-3xl font-bold mb-4 text-foreground">
+                Place Your Order
+              </h2>
+              <img
+                src={placeOrderImg}
+                alt="Place Your Order"
+                className="w-full max-w-2xl mx-auto rounded-xl mb-4 object-cover"
+              />
+              <p className="text-muted-foreground leading-relaxed">
+                All resellers must place their orders and make payment via EFT transfer before collection.
+              </p>
+            </div>
+
+            {/* Collection */}
+            <div className="text-center">
+              <h2 className="text-2xl md:text-3xl font-bold mb-4 text-foreground">
+                Collection
+              </h2>
+              <img
+                src={collectionImg}
+                alt="Collection"
+                className="w-full max-w-2xl mx-auto rounded-xl mb-4 object-cover"
+              />
+              <p className="text-muted-foreground leading-relaxed">
+                Products can be collected directly from our factory for added convenience.
+              </p>
+            </div>
+
+            {/* Exclusive Benefits */}
+            <div className="text-center">
+              <h2 className="text-2xl md:text-3xl font-bold mb-4 text-foreground">
+                Exclusive Benefits
+              </h2>
+              <img
+                src={exclusiveImg}
+                alt="Exclusive Benefits"
+                className="w-full max-w-2xl mx-auto rounded-xl mb-4 object-cover"
+              />
+            <p className="text-muted-foreground leading-relaxed mb-5">
+                Resellers who purchase over R1,000,000 worth of products annually may qualify for the opportunity to have their own branded line.
+              </p>
+              <p className="text-muted-foreground leading-relaxed mb-5">
+                Terms & Conditions apply.
+              </p>
+              <p className="text-muted-foreground leading-relaxed">
+                Join our reseller program today and embark on a rewarding journey with Lindiwe Sanitary Pads!
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* Application Form Section */}
         <section className="py-16 md:py-24 bg-background">
           <div className="max-w-6xl mx-auto px-4 md:px-8">
             <div className="grid md:grid-cols-5 gap-12">
@@ -82,6 +152,7 @@ export default function Reseller() {
           </div>
         </section>
 
+        {/* Network Section */}
         <section className="py-16 md:py-24 bg-card">
           <div className="max-w-4xl mx-auto px-4 md:px-8 text-center">
             <h2 className="text-2xl md:text-3xl font-bold mb-4 text-foreground">

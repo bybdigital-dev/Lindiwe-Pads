@@ -1,45 +1,50 @@
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import ProductCard from "@/components/ProductCard";
-import productImage from "@assets/generated_images/Sanitary_pad_product_packaging_7ced385b.png";
+import med from "@assets/generated_images/med.png";
+import maxithick from "@assets/generated_images/maxithick.png";
+import reg from "@assets/generated_images/reg.png";
+import maxithick2 from "@assets/generated_images/maxithick2.png";
+import UTL from "@assets/generated_images/ultrathinlong.png";
+import Long from "@assets/generated_images/long.png";
 
 export default function Products() {
   const products = [
     {
-      title: "Classic Comfort Pads",
+      title: "Medium",
       description:
-        "Our signature product - ultra-absorbent, comfortable, and designed for everyday use. Perfect for moderate to heavy flow.",
-      image: productImage,
+        "Perfect for everyday use, our Medium pads offer reliable absorbency and comfort for moderate flow. Designed to stay secure and discreet all day.",
+      image: med,
     },
     {
-      title: "Night Protection Pads",
+      title: "Maxi Thick",
       description:
-        "Extended coverage and maximum absorption for worry-free nights. Stay comfortable and confident while you sleep.",
-      image: productImage,
+        "For heavy flow and overnight protection, Maxi Thick provides maximum absorbency without compromising comfort. Sleep worry-free with extended coverage.",
+      image: maxithick,
     },
     {
-      title: "Active Lifestyle Pads",
+      title: "Regular",
       description:
-        "Designed for movement with secure adhesive and flexible fit. Perfect for sports, exercise, and active days.",
-      image: productImage,
+        "Light and flexible, our Regular pads are ideal for active days. Comfortable and secure, they move with you for uninterrupted confidence.",
+      image: reg,
     },
     {
-      title: "Ultra-Thin Daily Pads",
+      title: "Maxi Thick",
       description:
-        "Discreet protection for light flow days or as a panty liner. Thin, comfortable, and barely noticeable.",
-      image: productImage,
+        "Discreet and versatile, this Maxi Thick liner offers protection for light to moderate flow days. Perfect for additional security without bulk.",
+      image: maxithick2,
     },
     {
-      title: "Sensitive Skin Pads",
+      title: "Ultra Thin Long",
       description:
-        "Hypoallergenic and dermatologically tested for sensitive skin. Gentle care without compromising on protection.",
-      image: productImage,
+        "Hypoallergenic and dermatologically tested, Ultra Thin Long pads provide gentle care and full coverage for sensitive skin. Comfortable, lightweight, and reliable.",
+      image: UTL,
     },
     {
-      title: "Teen Starter Pack",
+      title: "Long",
       description:
-        "Specially designed for young women starting their journey. Includes educational materials and various pad sizes.",
-      image: productImage,
+        "Specially designed for young women starting their journey, Long pads offer extended coverage and comfort. Includes educational materials and various pad sizes.",
+      image: Long,
     },
   ];
 

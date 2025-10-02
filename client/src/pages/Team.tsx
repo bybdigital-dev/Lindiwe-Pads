@@ -2,28 +2,15 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { Award, Lightbulb, Heart, Trophy } from "lucide-react";
 
+// ✅ Import the Lindiwe photo from your assets folder
+import lindiwePhoto from "@assets/generated_images/lindiwe.jpg";
+
 export default function Team() {
   const achievements = [
-    {
-      icon: Award,
-      title: "2022 BIS Conference Award",
-      description: "Inaugural Recognition",
-    },
-    {
-      icon: Trophy,
-      title: "Entrepreneur of the Year",
-      description: "Business Partners 2023",
-    },
-    {
-      icon: Lightbulb,
-      title: "Industry Pioneer",
-      description: "Africa's First Female-Led Plant",
-    },
-    {
-      icon: Heart,
-      title: "Empowerment Leader",
-      description: "90+ Women Employed",
-    },
+    { icon: Award, title: "2022 BIS Conference Award", description: "Inaugural Recognition" },
+    { icon: Trophy, title: "Entrepreneur of the Year", description: "Business Partners 2023" },
+    { icon: Lightbulb, title: "Industry Pioneer", description: "Africa's First Female-Led Plant" },
+    { icon: Heart, title: "Empowerment Leader", description: "90+ Women Employed" },
   ];
 
   return (
@@ -47,18 +34,15 @@ export default function Team() {
             <div className="grid md:grid-cols-5 gap-12 items-start">
               <div className="md:col-span-2">
                 <div className="sticky top-24">
-                  <div className="aspect-[3/4] rounded-2xl overflow-hidden bg-primary/10 mb-6">
-                    <div className="w-full h-full flex items-center justify-center">
-                      <div className="text-center">
-                        <div className="w-32 h-32 rounded-full bg-primary/20 mx-auto mb-4 flex items-center justify-center">
-                          <span className="text-5xl font-bold text-primary">LN</span>
-                        </div>
-                        <p className="text-sm text-muted-foreground px-4">
-                          Profile photo coming soon
-                        </p>
-                      </div>
-                    </div>
+                  {/* ✅ Full block image */}
+                  <div className="w-full rounded-2xl overflow-hidden mb-6">
+                    <img
+                      src={lindiwePhoto}
+                      alt="Lindiwe Nkuna Kgopa"
+                      className="w-full h-full object-cover"
+                    />
                   </div>
+
                   <div className="text-center md:text-left">
                     <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-2">
                       Lindiwe Nkuna Kgopa
@@ -116,17 +100,19 @@ export default function Team() {
                         className="flex items-start space-x-4 p-4 rounded-xl bg-background hover-elevate transition-all"
                         data-testid={`achievement-${index}`}
                       >
-                        <div className="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center"
+                        <div
+                          className="flex-shrink-0 w-12 h-12 rounded-full flex items-center justify-center"
                           style={{
-                            background: index === 0 || index === 1
-                              ? "linear-gradient(135deg, hsl(43, 48%, 58%) 0%, hsl(43, 48%, 48%) 100%)"
-                              : "hsl(var(--primary) / 0.1)"
+                            background:
+                              index === 0 || index === 1
+                                ? "linear-gradient(135deg, hsl(43, 48%, 58%) 0%, hsl(43, 48%, 48%) 100%)"
+                                : "hsl(var(--primary) / 0.1)",
                           }}
                         >
-                          <achievement.icon 
+                          <achievement.icon
                             className="w-6 h-6"
                             style={{
-                              color: index === 0 || index === 1 ? "#ffffff" : "hsl(var(--primary))"
+                              color: index === 0 || index === 1 ? "#ffffff" : "hsl(var(--primary))",
                             }}
                           />
                         </div>
@@ -134,9 +120,7 @@ export default function Team() {
                           <h4 className="font-semibold text-foreground mb-1">
                             {achievement.title}
                           </h4>
-                          <p className="text-sm text-muted-foreground">
-                            {achievement.description}
-                          </p>
+                          <p className="text-sm text-muted-foreground">{achievement.description}</p>
                         </div>
                       </div>
                     ))}
@@ -149,9 +133,7 @@ export default function Team() {
 
         <section className="py-16 md:py-24 bg-primary text-primary-foreground">
           <div className="max-w-4xl mx-auto px-4 md:px-8 text-center">
-            <h2 className="text-3xl md:text-4xl font-bold mb-6">
-              Leading a Movement
-            </h2>
+            <h2 className="text-3xl md:text-4xl font-bold mb-6">Leading a Movement</h2>
             <p className="text-lg md:text-xl text-primary-foreground/90 leading-relaxed">
               Under Lindiwe's visionary leadership, Lindiwe Pads continues to break barriers,
               empower women, and revolutionize the menstrual health industry across Africa.
